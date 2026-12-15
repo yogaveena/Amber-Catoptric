@@ -175,3 +175,13 @@ Amber Catoptric focuses on:
 5. Start playing Amber Catoptric.
 
 No additional installation is required.
+
+## Mobile Experience
+
+The project aims to provide a convenient browser-based experience across devices.
+
+- Simple navigation
+- Readable interface
+- Accessible game instructions
+- Flexible screen layout
+- Easy access through GitHub Pages
