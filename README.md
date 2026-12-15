@@ -105,3 +105,12 @@ Amber Catoptric is designed as a browser-based game.
 - Add additional sound effects.
 - Enhance mobile responsiveness.
 - Introduce new environmental challenges.
+
+## Gameplay Tips
+
+- Observe the environment before moving objects.
+- Plan mirror rotations carefully.
+- Follow the direction of reflected light.
+- Check every solar receiver.
+- Complete one puzzle at a time.
+- Explore each level patiently.
