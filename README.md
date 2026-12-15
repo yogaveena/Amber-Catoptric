@@ -36,3 +36,15 @@ Solve optical puzzles by rotating mirrors and gears to redirect sunlight and act
 - A / D or Left / Right Arrows: Rotate
 - Space: Interact
 - Mouse: Select and drag objects
+
+## Level Design
+
+The game features five progressive puzzle levels:
+
+1. The First Reflection – Learn basic mirror mechanics.
+2. The Gear Connection – Explore connected mechanical systems.
+3. The Amber Waterfall – Solve more complex light paths.
+4. The Twin Sun Engine – Work with multiple gear networks.
+5. The Heart of Amber – Complete the final challenge.
+
+Each level introduces new puzzle-solving challenges.
