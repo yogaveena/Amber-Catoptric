@@ -196,3 +196,13 @@ Players are encouraged to:
 - Experiment with different mirror arrangements.
 - Discover hidden visual details.
 - Enjoy the mysteries of the amber caves.
+
+## Developer's Note
+
+Amber Catoptric represents creativity, experimentation, and the joy of game development.
+
+This project brings together puzzle design, interactive storytelling, and web technologies to create an enjoyable gaming experience.
+
+Thank you for exploring the world of Amber Catoptric!
+
+Keep exploring. Keep solving. Keep creating.
