@@ -48,3 +48,12 @@ The game features five progressive puzzle levels:
 5. The Heart of Amber – Complete the final challenge.
 
 Each level introduces new puzzle-solving challenges.
+
+## Gameplay Mechanics
+
+- Explore different sections of the ancient caves.
+- Select interactive mirrors and gears.
+- Rotate mirrors to change light direction.
+- Connect light beams with solar receivers.
+- Complete puzzles to unlock the next level.
+- Discover new challenges as the adventure progresses.
