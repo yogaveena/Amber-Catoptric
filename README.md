@@ -185,3 +185,14 @@ The project aims to provide a convenient browser-based experience across devices
 - Accessible game instructions
 - Flexible screen layout
 - Easy access through GitHub Pages
+
+## Hidden Discoveries
+
+Amber Catoptric is designed around mystery and exploration.
+
+Players are encouraged to:
+- Explore every corner of each level.
+- Observe unusual objects in the environment.
+- Experiment with different mirror arrangements.
+- Discover hidden visual details.
+- Enjoy the mysteries of the amber caves.
