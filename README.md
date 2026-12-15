@@ -156,3 +156,12 @@ Amber Catoptric focuses on:
 - Clear visual communication
 - Exploration and discovery
 - Engaging level progression
+
+## Performance Considerations
+
+- Lightweight browser-based implementation
+- Efficient JavaScript game logic
+- Canvas-based rendering
+- Organized project resources
+- Responsive gameplay experience
+- Designed for smooth browser interaction
