@@ -123,3 +123,15 @@ Amber Catoptric is designed as a browser-based game.
 4. Activate all required solar receivers.
 5. Unlock the exit gate.
 6. Complete all five adventure levels.****
+
+## Credits and Acknowledgements
+
+Amber Catoptric is an independent browser game project.
+
+Special thanks to:
+- HTML5 Canvas for game rendering.
+- JavaScript for interactive gameplay.
+- CSS for visual presentation.
+- GitHub for project hosting and version control.
+
+Created as a creative game development project.
