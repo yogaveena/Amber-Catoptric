@@ -7,3 +7,101 @@ A 5-level 2D HTML5 Canvas puzzle-adventure game set inside ancient fossilized am
 2. Click a mirror or gear (or press **W / S**) to select it.
 3. Rotate using **A / D**, **Left / Right Arrows**, **Space**, or by dragging with the mouse.
 4. Redirect sunlight beams to activate all solar receivers before amber resin seals the mechanisms.
+
+## Game Overview
+
+Amber Catoptric is a 5-level 2D puzzle adventure set inside mysterious ancient amber caves.
+
+## Main Objective
+
+Solve optical puzzles by rotating mirrors and gears to redirect sunlight and activate solar receivers.
+
+## Key Features
+
+- Five challenging puzzle levels
+- Interactive mirror and gear mechanics
+- Sunlight reflection puzzles
+- Ancient cave-inspired atmosphere
+- Browser-based gameplay
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- HTML Canvas
+
+## Controls
+
+- A / D or Left / Right Arrows: Rotate
+- Space: Interact
+- Mouse: Select and drag objects
+
+## Level Design
+
+The game features five progressive puzzle levels:
+
+1. The First Reflection – Learn basic mirror mechanics.
+2. The Gear Connection – Explore connected mechanical systems.
+3. The Amber Waterfall – Solve more complex light paths.
+4. The Twin Sun Engine – Work with multiple gear networks.
+5. The Heart of Amber – Complete the final challenge.
+
+Each level introduces new puzzle-solving challenges.
+
+## Gameplay Mechanics
+
+- Explore different sections of the ancient caves.
+- Select interactive mirrors and gears.
+- Rotate mirrors to change light direction.
+- Connect light beams with solar receivers.
+- Complete puzzles to unlock the next level.
+- Discover new challenges as the adventure progresses.
+
+**## Project Structure
+
+- index.html – Main game page
+- style.css – Game layout and visual styling
+- game.js – Core game logic
+- js/ – Supporting JavaScript modules
+- README.md – Project documentation
+- .github/ – GitHub configuration files**
+
+## Visual Design
+
+Amber Catoptric features an atmospheric visual style inspired by mysterious ancient caves.
+
+- Warm amber-inspired colour palette
+- Dark cave environments
+- Glowing light effects
+- Interactive puzzle elements
+- Clear visual feedback during gameplay
+- Adventure-themed presentation
+
+## Browser Compatibility
+
+Amber Catoptric is designed as a browser-based game.
+
+- Runs directly in a web browser.
+- Uses HTML5 and JavaScript.
+- Supports modern browsers.
+- No separate game installation is required.
+- GitHub Pages can be used to host the project.
+
+## Puzzle Features
+
+- Mirror rotation challenges
+- Light beam direction puzzles
+- Gear-based interactions
+- Solar receiver activation
+- Progressive difficulty
+- Exploration and problem-solving
+
+## Future Improvements
+
+- Add more puzzle levels.
+- Introduce new mirror types.
+- Improve visual effects.
+- Add additional sound effects.
+- Enhance mobile responsiveness.
+- Introduce new environmental challenges.
