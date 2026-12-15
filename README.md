@@ -57,3 +57,12 @@ Each level introduces new puzzle-solving challenges.
 - Connect light beams with solar receivers.
 - Complete puzzles to unlock the next level.
 - Discover new challenges as the adventure progresses.
+
+**## Project Structure
+
+- index.html – Main game page
+- style.css – Game layout and visual styling
+- game.js – Core game logic
+- js/ – Supporting JavaScript modules
+- README.md – Project documentation
+- .github/ – GitHub configuration files**
