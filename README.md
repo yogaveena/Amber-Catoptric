@@ -87,3 +87,12 @@ Amber Catoptric is designed as a browser-based game.
 - Supports modern browsers.
 - No separate game installation is required.
 - GitHub Pages can be used to host the project.
+
+## Puzzle Features
+
+- Mirror rotation challenges
+- Light beam direction puzzles
+- Gear-based interactions
+- Solar receiver activation
+- Progressive difficulty
+- Exploration and problem-solving
