@@ -77,3 +77,13 @@ Amber Catoptric features an atmospheric visual style inspired by mysterious anci
 - Interactive puzzle elements
 - Clear visual feedback during gameplay
 - Adventure-themed presentation
+
+## Browser Compatibility
+
+Amber Catoptric is designed as a browser-based game.
+
+- Runs directly in a web browser.
+- Uses HTML5 and JavaScript.
+- Supports modern browsers.
+- No separate game installation is required.
+- GitHub Pages can be used to host the project.
