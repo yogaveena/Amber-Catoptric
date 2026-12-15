@@ -135,3 +135,13 @@ Special thanks to:
 - GitHub for project hosting and version control.
 
 Created as a creative game development project.
+
+## Project Roadmap
+
+- [x] Create the main game interface
+- [x] Develop five puzzle levels
+- [x] Add mirror and gear mechanics
+- [x] Implement sunlight puzzles
+- [ ] Add more adventure levels
+- [ ] Introduce additional puzzle challenges
+- [ ] Improve sound and visual effects
