@@ -66,3 +66,14 @@ Each level introduces new puzzle-solving challenges.
 - js/ – Supporting JavaScript modules
 - README.md – Project documentation
 - .github/ – GitHub configuration files**
+
+## Visual Design
+
+Amber Catoptric features an atmospheric visual style inspired by mysterious ancient caves.
+
+- Warm amber-inspired colour palette
+- Dark cave environments
+- Glowing light effects
+- Interactive puzzle elements
+- Clear visual feedback during gameplay
+- Adventure-themed presentation
