@@ -96,3 +96,12 @@ Amber Catoptric is designed as a browser-based game.
 - Solar receiver activation
 - Progressive difficulty
 - Exploration and problem-solving
+
+## Future Improvements
+
+- Add more puzzle levels.
+- Introduce new mirror types.
+- Improve visual effects.
+- Add additional sound effects.
+- Enhance mobile responsiveness.
+- Introduce new environmental challenges.
