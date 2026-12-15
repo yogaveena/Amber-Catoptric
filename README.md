@@ -114,3 +114,12 @@ Amber Catoptric is designed as a browser-based game.
 - Check every solar receiver.
 - Complete one puzzle at a time.
 - Explore each level patiently.
+
+## Game Objectives
+
+1. Explore the mysterious amber caves.
+2. Understand the mirror and gear mechanisms.
+3. Redirect sunlight through the puzzle area.
+4. Activate all required solar receivers.
+5. Unlock the exit gate.
+6. Complete all five adventure levels.****
