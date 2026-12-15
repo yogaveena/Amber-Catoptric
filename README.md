@@ -145,3 +145,14 @@ Created as a creative game development project.
 - [ ] Add more adventure levels
 - [ ] Introduce additional puzzle challenges
 - [ ] Improve sound and visual effects
+
+## Game Design Principles
+
+Amber Catoptric focuses on:
+
+- Simple and intuitive controls
+- Interesting puzzle-solving experiences
+- Gradually increasing difficulty
+- Clear visual communication
+- Exploration and discovery
+- Engaging level progression
