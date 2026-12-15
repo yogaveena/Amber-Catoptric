@@ -165,3 +165,13 @@ Amber Catoptric focuses on:
 - Organized project resources
 - Responsive gameplay experience
 - Designed for smooth browser interaction
+
+## Installation and Setup
+
+1. Clone or download the repository.
+2. Open the project folder.
+3. Locate the index.html file.
+4. Open it in a modern web browser.
+5. Start playing Amber Catoptric.
+
+No additional installation is required.
